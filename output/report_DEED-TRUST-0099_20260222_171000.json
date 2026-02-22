@@ -1,0 +1,21 @@
+{
+  "deed": {
+    "doc_id": "DEED-TRUST-0099",
+    "county_raw": "San Mateo",
+    "state": "CA",
+    "date_signed": "2024-03-01",
+    "date_recorded": "2024-03-05",
+    "grantor": "Acme Corp",
+    "grantee": "Jane Doe",
+    "amount_numeric": 500000.0,
+    "amount_words": "Five Hundred Thousand Dollars",
+    "apn": "123-456-789",
+    "status": "RECORDED",
+    "county_canonical": "San Mateo",
+    "tax_rate": 0.011,
+    "estimated_tax": 5500.0,
+    "amount_from_words": 500000
+  },
+  "issues": [],
+  "is_valid": true
+}

@@ -1,0 +1,27 @@
+{
+  "deed": {
+    "doc_id": "DEED-TRUST-0200",
+    "county_raw": "S. Cruz",
+    "state": "CA",
+    "date_signed": "2024-06-20",
+    "date_recorded": "2024-06-10",
+    "grantor": "Horizon Real Estate LLC",
+    "grantee": "Bob & Alice Smith",
+    "amount_numeric": 900000.0,
+    "amount_words": "Nine Hundred Thousand Dollars",
+    "apn": "456-789-012",
+    "status": "PRELIMINARY",
+    "county_canonical": "Santa Cruz",
+    "tax_rate": 0.01,
+    "estimated_tax": 9000.0,
+    "amount_from_words": 900000
+  },
+  "issues": [
+    {
+      "field": "dates",
+      "severity": "ERROR",
+      "message": "Document recorded (2024-06-10) BEFORE signed (2024-06-20) — impossible chronology (10-day discrepancy)"
+    }
+  ],
+  "is_valid": false
+}

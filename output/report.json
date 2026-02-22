@@ -1,0 +1,32 @@
+{
+  "deed": {
+    "doc_id": "DEED-TRUST-0042",
+    "county_raw": "S. Clara",
+    "state": "CA",
+    "date_signed": "2024-01-15",
+    "date_recorded": "2024-01-10",
+    "grantor": "T.E.S.L.A. Holdings LLC",
+    "grantee": "John & Sarah Connor",
+    "amount_numeric": 1250000.0,
+    "amount_words": "One Million Two Hundred Thousand Dollars",
+    "apn": "992-001-XA",
+    "status": "PRELIMINARY",
+    "county_canonical": "Santa Clara",
+    "tax_rate": 0.012,
+    "estimated_tax": 15000.0,
+    "amount_from_words": 1200000
+  },
+  "issues": [
+    {
+      "field": "dates",
+      "severity": "ERROR",
+      "message": "Document recorded (2024-01-10) BEFORE signed (2024-01-15) — impossible chronology (5-day discrepancy)"
+    },
+    {
+      "field": "amount",
+      "severity": "ERROR",
+      "message": "Numeric amount ($1,250,000) does not match written-out amount ($1,200,000) — $50,000 discrepancy"
+    }
+  ],
+  "is_valid": false
+}

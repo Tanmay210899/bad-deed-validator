@@ -1,0 +1,27 @@
+{
+  "deed": {
+    "doc_id": "DEED-TRUST-0301",
+    "county_raw": "Sta. Clara",
+    "state": "CA",
+    "date_signed": "2024-08-01",
+    "date_recorded": "2024-08-15",
+    "grantor": "Sunrise Ventures Inc",
+    "grantee": "Carlos Rivera",
+    "amount_numeric": 2000000.0,
+    "amount_words": "One Million Eight Hundred Thousand Dollars",
+    "apn": "321-654-987",
+    "status": "RECORDED",
+    "county_canonical": "Santa Clara",
+    "tax_rate": 0.012,
+    "estimated_tax": 24000.0,
+    "amount_from_words": 1800000
+  },
+  "issues": [
+    {
+      "field": "amount",
+      "severity": "ERROR",
+      "message": "Numeric amount ($2,000,000) does not match written-out amount ($1,800,000) — $200,000 discrepancy"
+    }
+  ],
+  "is_valid": false
+}

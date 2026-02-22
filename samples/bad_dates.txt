@@ -1,0 +1,11 @@
+*** RECORDING REQ ***
+Doc: DEED-TRUST-0200
+County: S. Cruz  |  State: CA
+Date Signed: 2024-06-20
+Date Recorded: 2024-06-10
+Grantor:  Horizon Real Estate LLC
+Grantee:  Bob & Alice Smith
+Amount: $900,000.00 (Nine Hundred Thousand Dollars)
+APN: 456-789-012
+Status: PRELIMINARY
+*** END ***

@@ -1,0 +1,11 @@
+*** RECORDING REQ ***
+Doc: DEED-TRUST-0099
+County: San Mateo  |  State: CA
+Date Signed: 2024-03-01
+Date Recorded: 2024-03-05
+Grantor:  Acme Corp
+Grantee:  Jane Doe
+Amount: $500,000.00 (Five Hundred Thousand Dollars)
+APN: 123-456-789
+Status: RECORDED
+*** END ***
